@@ -1,7 +1,7 @@
 """FUSION3-v1: equal-weight reciprocal rank fusion of the PLIP, CONCH and Qwen3-VL image-to-image top 10s, then dedup-v1, k1.
 
-Logic copied unchanged from the research code (fusion.py, libraries.py, retrieval_test858.py); tests/test_fusion.py
-checks it against fixed cases.
+Logic copied unchanged from the research code; tests/test_pipeline.py checks it against fixed cases and a second
+implementation.
 """
 
 import hashlib
@@ -79,6 +79,6 @@ def take_notes(ranked_rows, row_pos, keys, captions, k=1, exclude=None):
 
 
 def random_first(row_ids, query_id, seed=0):
-    """The random-note control (grid random rule at k1): first row of an md5-seeded permutation."""
+    """The random-note control at k1: first row of an md5-seeded permutation."""
     s = int(hashlib.md5(f"{seed}:{query_id}".encode()).hexdigest()[:8], 16)
     return row_ids[int(np.random.default_rng(s).permutation(len(row_ids))[0])]

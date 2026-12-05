@@ -9,7 +9,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")))
-from pipeline.encoders import qwen as Q  # noqa: E402
+from pipeline.encoders import qwen as Q
 
 
 def reply(obj):
@@ -29,7 +29,7 @@ def main():
                 w, h = im.size
             v, got = be.embed([req["path"]], [Q.expected_tokens(w, h)])
             reply({"id": req["id"], "vector_b64": base64.b64encode(v[0].astype("float32").tobytes()).decode(), "tokens": got[0]})
-        except BaseException as e:  # noqa: BLE001 (a refused check must not end the worker)
+        except BaseException as e:  # a refused check must not end the worker
             reply({"id": req["id"], "error": f"{type(e).__name__}: {str(e)[:300]}"})
 
 

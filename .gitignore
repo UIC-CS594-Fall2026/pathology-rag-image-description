@@ -218,3 +218,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project: data, models, secrets and environments never go to git
+data/
+.venv-qwen/
+*.zip
+*.part
+app/frontend/node_modules/
+# the built web app ships so users need no Node.js
+!app/frontend/dist/

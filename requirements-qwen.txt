@@ -1,0 +1,17 @@
+# Qwen environment (.venv-qwen, Python 3.11): Qwen3-VL-Embedding-2B needs transformers 4.57.3, so it has its own venv.
+# The five pins checked at load (pipeline/encoders/qwen.py SPEC["packages"]) come first.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.3
+qwen-vl-utils==0.0.14
+huggingface_hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
+numpy==2.4.6
+pillow==13.0.0
+av==18.1.0
+PyYAML==6.0.3
+regex==2026.11.19
+requests==2.34.2
+tqdm==4.70.1

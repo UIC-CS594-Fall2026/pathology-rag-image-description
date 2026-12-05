@@ -1,0 +1,239 @@
+{
+ "run_id": "test-judge-v1-20261123T195802",
+ "created": "2026-11-23T19:58:02",
+ "metrics": {
+  "results": {
+   "full": {
+    "images_with_open": 849,
+    "questions": 2751,
+    "bootstrap": {
+     "images": "7191791263a6d6283990efca8841e917",
+     "draws": "90c29b879de293a4f0bdadd134681b37"
+    },
+    "by_source": {
+     "G1|C1|fusion3_B_k1": {
+      "judge_hit": [
+       0.2806,
+       0.2583,
+       0.303
+      ],
+      "hits": 772,
+      "rows": 2751,
+      "judge_correct": 0.1047,
+      "v2_f1": 0.0951,
+      "verdicts": {
+       "partial": 484,
+       "incorrect": 1183,
+       "abstained": 796,
+       "correct": 187,
+       "exact": 101
+      }
+     },
+     "G1|C1|image_only": {
+      "judge_hit": [
+       0.1101,
+       0.0966,
+       0.1244
+      ],
+      "hits": 303,
+      "rows": 2751,
+      "judge_correct": 0.0214,
+      "v2_f1": 0.0257,
+      "verdicts": {
+       "partial": 244,
+       "incorrect": 1603,
+       "abstained": 845,
+       "correct": 44,
+       "exact": 15
+      }
+     },
+     "G1|C1|random_B_k1": {
+      "judge_hit": [
+       0.0345,
+       0.0272,
+       0.0426
+      ],
+      "hits": 95,
+      "rows": 2751,
+      "judge_correct": 0.0065,
+      "v2_f1": 0.0067,
+      "verdicts": {
+       "incorrect": 1697,
+       "partial": 77,
+       "abstained": 959,
+       "correct": 15,
+       "exact": 3
+      }
+     }
+    },
+    "paired": {
+     "G1-B minus G1|C1|image_only": {
+      "judge_hit": [
+       0.1705,
+       0.1478,
+       0.1943
+      ],
+      "judge_correct": [
+       0.0832,
+       0.071,
+       0.0953
+      ],
+      "f1": [
+       0.0694,
+       0.0587,
+       0.0796
+      ],
+      "judge_hit_unrounded": 0.17048346055979643,
+      "questions": 2751
+     },
+     "G1-B minus G1|C1|random_B_k1": {
+      "judge_hit": [
+       0.2461,
+       0.2235,
+       0.2695
+      ],
+      "judge_correct": [
+       0.0981,
+       0.086,
+       0.1102
+      ],
+      "f1": [
+       0.0883,
+       0.0775,
+       0.0987
+      ],
+      "judge_hit_unrounded": 0.2460923300617957,
+      "questions": 2751
+     }
+    }
+   },
+   "audit_unflagged": {
+    "images_with_open": 748,
+    "questions": 2420,
+    "bootstrap": {
+     "images": "4eaca0618afe462a4ecb03454fe18c77",
+     "draws": "02fdd245f2489337853ac49c4255f596"
+    },
+    "by_source": {
+     "G1|C1|fusion3_B_k1": {
+      "judge_hit": [
+       0.2541,
+       0.2316,
+       0.2788
+      ],
+      "hits": 615,
+      "rows": 2420,
+      "judge_correct": 0.0913,
+      "v2_f1": 0.0841,
+      "verdicts": {
+       "partial": 394,
+       "incorrect": 1067,
+       "abstained": 738,
+       "correct": 140,
+       "exact": 81
+      }
+     },
+     "G1|C1|image_only": {
+      "judge_hit": [
+       0.1037,
+       0.0902,
+       0.1176
+      ],
+      "hits": 251,
+      "rows": 2420,
+      "judge_correct": 0.0207,
+      "v2_f1": 0.0243,
+      "verdicts": {
+       "partial": 201,
+       "incorrect": 1400,
+       "abstained": 769,
+       "correct": 39,
+       "exact": 11
+      }
+     },
+     "G1|C1|random_B_k1": {
+      "judge_hit": [
+       0.0339,
+       0.0261,
+       0.0423
+      ],
+      "hits": 82,
+      "rows": 2420,
+      "judge_correct": 0.007,
+      "v2_f1": 0.0069,
+      "verdicts": {
+       "incorrect": 1460,
+       "partial": 65,
+       "abstained": 878,
+       "correct": 15,
+       "exact": 2
+      }
+     }
+    },
+    "paired": {
+     "G1-B minus G1|C1|image_only": {
+      "judge_hit": [
+       0.1504,
+       0.1274,
+       0.1749
+      ],
+      "judge_correct": [
+       0.0707,
+       0.0584,
+       0.0843
+      ],
+      "f1": [
+       0.0598,
+       0.049,
+       0.0705
+      ],
+      "judge_hit_unrounded": 0.15041322314049588,
+      "questions": 2420
+     },
+     "G1-B minus G1|C1|random_B_k1": {
+      "judge_hit": [
+       0.2202,
+       0.1985,
+       0.2446
+      ],
+      "judge_correct": [
+       0.0843,
+       0.0718,
+       0.0988
+      ],
+      "f1": [
+       0.0771,
+       0.0664,
+       0.0882
+      ],
+      "judge_hit_unrounded": 0.22024793388429753,
+      "questions": 2420
+     }
+    }
+   },
+   "note": "judge hit not human-validated (A1); evaluation of the user-selected G1-B (S11b); G1-A remains the original rule's winner"
+  },
+  "rows_by_verdict": {
+   "partial": 1202,
+   "incorrect": 5670,
+   "abstained": 3325,
+   "correct": 421,
+   "exact": 386
+  },
+  "stopped": null,
+  "requests_this_run": 4936,
+  "requests_cumulative": 4936,
+  "spent_cumulative_usd": 2.9463,
+  "restored_from_ledger": 0,
+  "ambiguous_retried": 0,
+  "tokens_this_run": [
+   1332586,
+   28114
+  ]
+ },
+ "source_record": {
+  "file": "test-judge-v1.json",
+  "md5": "29eeef46572f06648f59b29ec95de596"
+ },
+ "note": "judge hit is not human-validated (A1)"
+}

@@ -1,0 +1,138 @@
+{
+ "run_ids": [
+  "pilot-judge-v1-20261115T233217",
+  "pilot-score-v1-4ee8bbe4"
+ ],
+ "cohort": "pilot: 200 validation images, 617 open-ended questions",
+ "setup": "PLIP retrieval; earlier 3-to-5-sentence description prompt; judge Claude Sonnet 5; 2,000 image-cluster bootstrap draws, seed 0",
+ "rule": "highest judge hit on the PathVQA-only library; ties by v2 F1, v2 EM, smaller k at 3 decimals",
+ "selected_k": {
+  "LLaVA-Med v1.5 Mistral 7B": 1,
+  "Quilt-LLaVA v1.5 7B": 1
+ },
+ "judged_pathvqa_only_library": {
+  "LLaVA-Med v1.5 Mistral 7B": {
+   "k1": {
+    "judge_hit": 0.25121555915721233,
+    "ci": [
+     0.20558449547761315,
+     0.29983390119250425
+    ],
+    "judge_correct": 0.0713128038897893,
+    "v2_f1": 0.07452073408313278,
+    "v2_em": 0.014586709886547812
+   },
+   "k3": {
+    "judge_hit": 0.19773095623987033,
+    "ci": [
+     0.16062992125984252,
+     0.2400015898251192
+    ],
+    "judge_correct": 0.06482982171799027,
+    "v2_f1": 0.06652860015907018,
+    "v2_em": 0.012965964343598054
+   },
+   "k5": {
+    "judge_hit": 0.19448946515397084,
+    "ci": [
+     0.15656525317068448,
+     0.2347335209003215
+    ],
+    "judge_correct": 0.05186385737439222,
+    "v2_f1": 0.056893307626908245,
+    "v2_em": 0.008103727714748784
+   }
+  },
+  "Quilt-LLaVA v1.5 7B": {
+   "k1": {
+    "judge_hit": 0.23987034035656402,
+    "ci": [
+     0.1952790404040404,
+     0.2890817002118643
+    ],
+    "judge_correct": 0.07455429497568881,
+    "v2_f1": 0.07475414015122281,
+    "v2_em": 0.029173419773095625
+   },
+   "k3": {
+    "judge_hit": 0.21231766612641814,
+    "ci": [
+     0.1731724239258195,
+     0.25464017172924625
+    ],
+    "judge_correct": 0.07293354943273905,
+    "v2_f1": 0.06524661027867286,
+    "v2_em": 0.02593192868719611
+   },
+   "k5": {
+    "judge_hit": 0.22690437601296595,
+    "ci": [
+     0.18578238318370452,
+     0.2724289992111023
+    ],
+    "judge_correct": 0.07455429497568881,
+    "v2_f1": 0.05986171221179325,
+    "v2_em": 0.02106969205834684
+   }
+  }
+ },
+ "v2_f1_pathvqa_arch_library": {
+  "LLaVA-Med v1.5 Mistral 7B": {
+   "k1": {
+    "v2_f1": 0.07473683348885943,
+    "ci": [
+     0.057,
+     0.0934
+    ]
+   },
+   "k3": {
+    "v2_f1": 0.06147104291350645,
+    "ci": [
+     0.0479,
+     0.0778
+    ]
+   },
+   "k5": {
+    "v2_f1": 0.05000011078233376,
+    "ci": [
+     0.037,
+     0.0644
+    ]
+   }
+  },
+  "Quilt-LLaVA v1.5 7B": {
+   "k1": {
+    "v2_f1": 0.07583463717985599,
+    "ci": [
+     0.058,
+     0.0965
+    ]
+   },
+   "k3": {
+    "v2_f1": 0.06680882889923831,
+    "ci": [
+     0.0507,
+     0.0839
+    ]
+   },
+   "k5": {
+    "v2_f1": 0.053093368004227,
+    "ci": [
+     0.0393,
+     0.0683
+    ]
+   }
+  }
+ },
+ "note": "judge hit is not human-validated",
+ "source_records": [
+  {
+   "file": "pilot_judge_v1.json",
+   "md5": "54e9754a803dc5d91ea7b6e9cf2ab0c9"
+  },
+  {
+   "file": "pilot_score_v1.json",
+   "md5": "ea57f8213cd33d1a92a208ea1de4e8b7"
+  }
+ ]
+}

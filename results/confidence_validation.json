@@ -1,0 +1,233 @@
+{
+ "run_id": "app1-confidence-check-20261125T192240",
+ "created": "2026-11-25T19:22:48",
+ "note": "judge hit is not human-validated (A1); validation only; exploratory, cut-offs tuned on validation",
+ "overall": {
+  "g1b_hit": 0.2729,
+  "ci95": [
+   0.2496,
+   0.2958
+  ],
+  "image_only_hit": 0.0876
+ },
+ "auc": {
+  "sim_plip": 0.6302,
+  "sim_conch": 0.642,
+  "sim_qwen3vl": 0.6815,
+  "top1_plip": 0.6321,
+  "top1_conch": 0.6252,
+  "top1_qwen3vl": 0.6587,
+  "sim_mean": 0.7033,
+  "note_words": 0.4143
+ },
+ "quartiles": {
+  "sim_plip": [
+   {
+    "band": "Q1 0.699-0.889",
+    "images": 202,
+    "questions": 627,
+    "g1b_hit": 0.1834,
+    "ci95": [
+     0.1428,
+     0.2246
+    ],
+    "image_only_hit": 0.0702
+   },
+   {
+    "band": "Q2 0.889-0.918",
+    "images": 208,
+    "questions": 673,
+    "g1b_hit": 0.214,
+    "ci95": [
+     0.1733,
+     0.259
+    ],
+    "image_only_hit": 0.0773
+   },
+   {
+    "band": "Q3 0.918-0.941",
+    "images": 204,
+    "questions": 636,
+    "g1b_hit": 0.2689,
+    "ci95": [
+     0.2222,
+     0.3154
+    ],
+    "image_only_hit": 0.0833
+   },
+   {
+    "band": "Q4 0.941-0.997",
+    "images": 206,
+    "questions": 666,
+    "g1b_hit": 0.4204,
+    "ci95": [
+     0.3679,
+     0.4733
+    ],
+    "image_only_hit": 0.1186
+   }
+  ],
+  "sim_conch": [
+   {
+    "band": "Q1 0.022-0.707",
+    "images": 202,
+    "questions": 634,
+    "g1b_hit": 0.1073,
+    "ci95": [
+     0.0778,
+     0.139
+    ],
+    "image_only_hit": 0.0568
+   },
+   {
+    "band": "Q2 0.707-0.832",
+    "images": 205,
+    "questions": 625,
+    "g1b_hit": 0.3088,
+    "ci95": [
+     0.2614,
+     0.3568
+    ],
+    "image_only_hit": 0.0752
+   },
+   {
+    "band": "Q3 0.832-0.897",
+    "images": 205,
+    "questions": 667,
+    "g1b_hit": 0.2894,
+    "ci95": [
+     0.2432,
+     0.3406
+    ],
+    "image_only_hit": 0.0825
+   },
+   {
+    "band": "Q4 0.897-0.999",
+    "images": 208,
+    "questions": 676,
+    "g1b_hit": 0.3787,
+    "ci95": [
+     0.3282,
+     0.4303
+    ],
+    "image_only_hit": 0.1331
+   }
+  ],
+  "sim_qwen3vl": [
+   {
+    "band": "Q1 0.338-0.835",
+    "images": 203,
+    "questions": 663,
+    "g1b_hit": 0.1101,
+    "ci95": [
+     0.0791,
+     0.1438
+    ],
+    "image_only_hit": 0.0664
+   },
+   {
+    "band": "Q2 0.835-0.897",
+    "images": 206,
+    "questions": 664,
+    "g1b_hit": 0.2259,
+    "ci95": [
+     0.1831,
+     0.2744
+    ],
+    "image_only_hit": 0.0798
+   },
+   {
+    "band": "Q3 0.897-0.939",
+    "images": 205,
+    "questions": 662,
+    "g1b_hit": 0.3263,
+    "ci95": [
+     0.2793,
+     0.3748
+    ],
+    "image_only_hit": 0.0816
+   },
+   {
+    "band": "Q4 0.939-0.993",
+    "images": 206,
+    "questions": 613,
+    "g1b_hit": 0.4421,
+    "ci95": [
+     0.3952,
+     0.4908
+    ],
+    "image_only_hit": 0.1256
+   }
+  ],
+  "sim_mean": [
+   {
+    "band": "Q1 0.576-0.811",
+    "images": 200,
+    "questions": 615,
+    "g1b_hit": 0.0715,
+    "ci95": [
+     0.0443,
+     0.1001
+    ],
+    "image_only_hit": 0.0488
+   },
+   {
+    "band": "Q2 0.811-0.866",
+    "images": 208,
+    "questions": 679,
+    "g1b_hit": 0.2518,
+    "ci95": [
+     0.2112,
+     0.2952
+    ],
+    "image_only_hit": 0.081
+   },
+   {
+    "band": "Q3 0.866-0.909",
+    "images": 204,
+    "questions": 652,
+    "g1b_hit": 0.2991,
+    "ci95": [
+     0.2519,
+     0.3496
+    ],
+    "image_only_hit": 0.0828
+   },
+   {
+    "band": "Q4 0.909-0.996",
+    "images": 208,
+    "questions": 656,
+    "g1b_hit": 0.4573,
+    "ci95": [
+     0.4073,
+     0.5106
+    ],
+    "image_only_hit": 0.1357
+   }
+  ]
+ },
+ "rules": {
+  "all three >= 0.9": {
+   "images": 125,
+   "questions": 386,
+   "g1b_hit": 0.513,
+   "ci95": [
+    0.4555,
+    0.5714
+   ]
+  },
+  "not all three >= 0.9": {
+   "images": 695,
+   "questions": 2216,
+   "g1b_hit": 0.231,
+   "ci95": [
+    0.2075,
+    0.2551
+   ]
+  }
+ },
+ "source_record": {
+  "file": "app1-confidence-check-20261125T192240.json",
+  "md5": "b68cb17d8534990b559829622d9f87f0"
+ }
+}

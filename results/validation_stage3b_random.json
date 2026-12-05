@@ -1,0 +1,82 @@
+{
+ "run_id": "stage3b-judge-v1-20261122T185957",
+ "created": "2026-11-22T18:59:57",
+ "metrics": {
+  "comparison": {
+   "G1-B (Stage 3a verdicts)": {
+    "judge_hit": [
+     0.2729,
+     0.2496,
+     0.2958
+    ],
+    "hits": 710,
+    "judge_correct": 0.0988,
+    "v2_f1": 0.0961,
+    "verdicts": {
+     "incorrect": 1161,
+     "partial": 453,
+     "exact": 110,
+     "abstained": 731,
+     "correct": 147
+    }
+   },
+   "G1 random-B": {
+    "judge_hit": [
+     0.0384,
+     0.0299,
+     0.0478
+    ],
+    "hits": 100,
+    "judge_correct": 0.01,
+    "v2_f1": 0.0114,
+    "verdicts": {
+     "incorrect": 1612,
+     "abstained": 890,
+     "partial": 74,
+     "exact": 12,
+     "correct": 14
+    }
+   },
+   "G1-B minus random-B": {
+    "judge_hit": [
+     0.2344,
+     0.2104,
+     0.2587
+    ],
+    "judge_hit_unrounded": 0.23443504996156803,
+    "judge_correct": [
+     0.0888,
+     0.0759,
+     0.1014
+    ],
+    "v2_f1": [
+     0.0847,
+     0.0737,
+     0.0959
+    ],
+    "questions": 2602,
+    "images": 820
+   },
+   "bootstrap": {
+    "images": "52fa1ed4cbdca20d335d21a42eada3c0",
+    "draws": "798985890ccee66858c8b58873c18eb6"
+   },
+   "note": "reported comparison, no decision rule; judge hit not human-validated (A1)"
+  },
+  "stopped": null,
+  "requests_this_run": 1491,
+  "requests_cumulative": 1491,
+  "spent_cumulative_usd": 0.8916,
+  "restored_from_ledger": 0,
+  "ambiguous_retried": 0,
+  "tokens_this_run": [
+   401690,
+   8826
+  ]
+ },
+ "source_record": {
+  "file": "stage3b-judge-v1.json",
+  "md5": "4b1af8a18fe1ba71bfdf0b55915d1bca"
+ },
+ "note": "judge hit is not human-validated (A1)"
+}

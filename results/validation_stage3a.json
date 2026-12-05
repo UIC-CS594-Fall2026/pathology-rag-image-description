@@ -1,0 +1,141 @@
+{
+ "run_id": "stage3a-judge-v1-20261122T172642",
+ "created": "2026-11-22T17:26:42",
+ "metrics": {
+  "by_source": {
+   "G1|C1|fusion3_A_k1": {
+    "judge_hit": [
+     0.2798,
+     0.2561,
+     0.303
+    ],
+    "judge_correct": 0.1018,
+    "v2_f1": 0.0982,
+    "verdicts": {
+     "incorrect": 1162,
+     "partial": 463,
+     "exact": 111,
+     "abstained": 712,
+     "correct": 154
+    }
+   },
+   "G1|C1|fusion3_B_k1": {
+    "judge_hit": [
+     0.2729,
+     0.2496,
+     0.2958
+    ],
+    "judge_correct": 0.0988,
+    "v2_f1": 0.0961,
+    "verdicts": {
+     "incorrect": 1161,
+     "partial": 453,
+     "exact": 110,
+     "abstained": 731,
+     "correct": 147
+    }
+   },
+   "G1|C1|image_only": {
+    "judge_hit": [
+     0.0876,
+     0.0757,
+     0.1003
+    ],
+    "judge_correct": 0.0234,
+    "v2_f1": 0.0238,
+    "verdicts": {
+     "incorrect": 1598,
+     "abstained": 776,
+     "correct": 48,
+     "partial": 167,
+     "exact": 13
+    }
+   },
+   "G2|C1|fusion3_A_k1": {
+    "judge_hit": [
+     0.2606,
+     0.237,
+     0.2844
+    ],
+    "judge_correct": 0.098,
+    "v2_f1": 0.0851,
+    "verdicts": {
+     "correct": 171,
+     "partial": 423,
+     "incorrect": 1171,
+     "abstained": 753,
+     "exact": 84
+    }
+   },
+   "G2|C1|fusion3_B_k1": {
+    "judge_hit": [
+     0.2525,
+     0.2289,
+     0.2758
+    ],
+    "judge_correct": 0.0934,
+    "v2_f1": 0.0825,
+    "verdicts": {
+     "correct": 160,
+     "partial": 414,
+     "incorrect": 1181,
+     "abstained": 764,
+     "exact": 83
+    }
+   },
+   "G2|C1|image_only": {
+    "judge_hit": [
+     0.1049,
+     0.0902,
+     0.1202
+    ],
+    "judge_correct": 0.0273,
+    "v2_f1": 0.0257,
+    "verdicts": {
+     "incorrect": 1401,
+     "abstained": 928,
+     "partial": 202,
+     "correct": 46,
+     "exact": 25
+    }
+   }
+  },
+  "selection_rule": {
+   "judge_hit_unrounded": {
+    "G1-A": 0.2797847809377402,
+    "G1-B": 0.27286702536510377,
+    "G2-A": 0.2605687932359723,
+    "G2-B": 0.25249807840122984
+   },
+   "v2_f1_unrounded": {
+    "G1-A": 0.09817017099039849,
+    "G1-B": 0.09608536110389759,
+    "G2-A": 0.08512489634172049,
+    "G2-B": 0.08253886464346744
+   },
+   "tied_on_judge_hit": [
+    "G1-A"
+   ],
+   "tied_after_v2_f1": [
+    "G1-A"
+   ],
+   "selected_by_rule": "G1-A",
+   "note": "rule applied mechanically; the selection is recorded only after your review"
+  },
+  "stopped": null,
+  "requests_this_run": 5459,
+  "requests_cumulative": 5459,
+  "spent_cumulative_usd": 3.2482,
+  "restored_from_ledger": 0,
+  "ambiguous_retried": 0,
+  "tokens_this_run": [
+   1470320,
+   30752
+  ]
+ },
+ "source_record": {
+  "file": "stage3a-judge-v1.json",
+  "md5": "37212d165236372b0b4f20b55a1e73e8"
+ },
+ "note": "judge hit is not human-validated (A1)"
+}

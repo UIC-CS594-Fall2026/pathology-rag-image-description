@@ -1,0 +1,27 @@
+{
+ "run_id": "equivalence-20261125T225123",
+ "images": 831,
+ "exact_numpy": {
+  "pick_and_note_equal": 831,
+  "all_three_top10_equal": 827,
+  "differing_lists": 4,
+  "of_which_rounding_ties_below_1e-6": 4,
+  "ms_per_query": 8.87
+ },
+ "test_guard": {
+  "validation_max_cos_to_test": 0.9952,
+  "validation_refused_at_0.998": 0,
+  "test_self_cos": 1.0
+ },
+ "chroma": {
+  "pick_and_note_equal": 831,
+  "ms_per_query": 18.51
+ },
+ "reference": {
+  "artifact": "fusion3_validation831.json",
+  "md5": "08a3370f512f1fbb7383bc3f53c0d2a6",
+  "record": "fusion3-s2-retr-B-e8a7901a76.json"
+ },
+ "passed": true,
+ "failures": []
+}
